@@ -1,12 +1,121 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>nini lab — Free Browser Games</title>
-<style>body{font-family:sans-serif;background:#0f172a;color:#fff;text-align:center;padding:24px}a{display:block;background:#1e293b;color:#fff;text-decoration:none;padding:18px;margin:12px auto;max-width:420px;border-radius:14px;font-size:20px}</style>
-</head><body>
-<h1>nini lab</h1>
-<p>Small free browser games from Japan. Drop, merge, grow!</p>
-<a href="castle/castle-game%20(1).html">🏯 Castle Merge: Fort to Himeji</a>
-  <a href="dino/dino-game.html">🦖 Dino Merge: Egg to Megalodon</a>
-  <a href="animal/animal-game.html">🐼 Droopy Animals: Merge Puzzle</a>
-<a href="https://ninilab.itch.io">🎮 All games &amp; tips on itch.io</a>
-</body></html>
+<meta name="description" content="Free browser games by nini lab. Play right here — no download. Castle, Dino, Animals, Sushi merge puzzles and a Canon in D drum rhythm game.">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: #14101f;
+    color: #f4f1ff;
+    min-height: 100vh;
+    padding: 28px 18px 40px;
+  }
+  .wrap { max-width: 520px; margin: 0 auto; }
+  h1 {
+    font-size: 34px; line-height: 1.1; letter-spacing: .5px;
+    background: linear-gradient(90deg, #ff4fc3, #ffb84f, #4fe3ff);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .sub { margin-top: 8px; font-size: 15px; color: #c9c2e6; line-height: 1.5; }
+  .games { margin-top: 24px; display: flex; flex-direction: column; gap: 14px; }
+  a.game {
+    display: flex; align-items: center; gap: 14px;
+    text-decoration: none; color: #fff;
+    background: #221a38; border: 2px solid #3a2d63; border-radius: 18px;
+    padding: 16px 18px;
+    box-shadow: 0 4px 18px rgba(0,0,0,.35);
+  }
+  a.game:active { transform: scale(.985); }
+  .emoji { font-size: 36px; line-height: 1; flex: 0 0 auto; }
+  .name { font-size: 19px; font-weight: 800; line-height: 1.25; }
+  .desc { margin-top: 3px; font-size: 13.5px; color: #c9c2e6; line-height: 1.45; }
+  .play {
+    margin-left: auto; flex: 0 0 auto;
+    font-size: 13px; font-weight: 800; letter-spacing: .5px;
+    background: linear-gradient(90deg, #ff4fc3, #7b5cff);
+    color: #fff; border-radius: 999px; padding: 8px 14px;
+  }
+  .drum  { border-color: #ff4fc3; box-shadow: 0 0 18px rgba(255,79,195,.35); }
+  .sushi { border-color: #ffb84f; }
+  .castle{ border-color: #8f7bff; }
+  .dino  { border-color: #4fe3a5; }
+  .animal{ border-color: #4fc3ff; }
+  .itch {
+    margin-top: 26px; text-align: center;
+    background: #1c1530; border: 1.5px dashed #5a4a94; border-radius: 18px;
+    padding: 18px;
+  }
+  .itch p { font-size: 14px; color: #c9c2e6; line-height: 1.55; }
+  .itch a {
+    display: inline-block; margin-top: 12px;
+    background: #fa5c5c; color: #fff; text-decoration: none;
+    font-weight: 800; font-size: 16px; border-radius: 999px; padding: 12px 22px;
+  }
+  footer { margin-top: 28px; text-align: center; font-size: 12.5px; color: #8d84b5; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>nini lab</h1>
+  <p class="sub">Free browser games — tap and play right here. No download, no sign-up.</p>
+
+  <div class="games">
+    <a class="game drum" href="drum-game.html">
+      <span class="emoji">🥁</span>
+      <span>
+        <span class="name">DRUM BEAT! — Canon in D × Drums</span>
+        <span class="desc" style="display:block">Drum along to Canon in D. Extra taps are BAD!</span>
+      </span>
+      <span class="play">PLAY</span>
+    </a>
+
+    <a class="game sushi" href="sushi-game.html">
+      <span class="emoji">🍣</span>
+      <span>
+        <span class="name">Sushi Merge: Egg to Sushi Boat</span>
+        <span class="desc" style="display:block">Merge sushi, from a tiny egg to a sushi boat!</span>
+      </span>
+      <span class="play">PLAY</span>
+    </a>
+
+    <a class="game castle" href="castle/castle-game%20(1).html">
+      <span class="emoji">🏯</span>
+      <span>
+        <span class="name">Castle Merge: Fort to Himeji</span>
+        <span class="desc" style="display:block">Merge castles. Grow to Himeji!</span>
+      </span>
+      <span class="play">PLAY</span>
+    </a>
+
+    <a class="game dino" href="dino/dino-game.html">
+      <span class="emoji">🦖</span>
+      <span>
+        <span class="name">Dino Merge: Egg to Megalodon</span>
+        <span class="desc" style="display:block">Merge dinos. Egg to Megalodon!</span>
+      </span>
+      <span class="play">PLAY</span>
+    </a>
+
+    <a class="game animal" href="animal/animal-game.html">
+      <span class="emoji">🐳</span>
+      <span>
+        <span class="name">Droopy Animals: Merge Puzzle</span>
+        <span class="desc" style="display:block">Merge droopy animals to a whale!</span>
+      </span>
+      <span class="play">PLAY</span>
+    </a>
+  </div>
+
+  <div class="itch">
+    <p>All games, updates &amp; tips are on itch.io.<br>If you enjoyed a game, a tip there means a lot!</p>
+    <a href="https://ninilab.itch.io">All games &amp; tips on itch.io</a>
+  </div>
+
+  <footer>nini lab — free browser games, made one at a time.</footer>
+</div>
+</body>
+</html>
